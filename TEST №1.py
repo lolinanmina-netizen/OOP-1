@@ -67,17 +67,17 @@ class BankAccount:
         )
 
 
-mage1 = MageHero("Merlin", 50, 100, 150)
-mage2 = MageHero("Gandalf", 50, 120, 200)
-warrior = WarriorHero("Conan", 50, 200, 0)
+mag1 = MageHero("Merlin", 50, 100, 150)
+mag2 = MageHero("Kitana", 50, 120, 200)
+warrior = WarriorHero("Bilgeits", 89, 2000, 0)
 
 
-acc1 = BankAccount(mage1, 5000, "1234")
-acc2 = BankAccount(mage2, 3000, "5678")
-acc3 = BankAccount(warrior, 2000, "9999")
+acc1 = BankAccount(mag1, 5000, "12394")
+acc2 = BankAccount(mag2, 3000, "56798")
+acc3 = BankAccount(warrior, 20000000, "9999")
 
 
-mage1.action()
+mag1.action()
 warrior.action()
 
 print(acc1)
